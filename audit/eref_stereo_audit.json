@@ -1,0 +1,30 @@
+{
+ "C5_peg8": {
+  "n_free_conformers": 100,
+  "warhead_inchikey_counts_in_unspecified_free_ensemble": {
+   "GPSLYTIDVZDODP-QCKZDCLWSA-N": 57,
+   "GPSLYTIDVZDODP-HNSKJHPRSA-N": 43
+  },
+  "crystal_key": "GPSLYTIDVZDODP-HNSKJHPRSA-N",
+  "lowest_energy_unspecified_conformer_is_crystal_diastereomer": true,
+  "best_unspecified_key": "GPSLYTIDVZDODP-HNSKJHPRSA-N",
+  "Eref_unspecified": 96.59,
+  "Eref_crystal_warhead_S_glut": 104.03,
+  "Eref_crystal_warhead_R_glut": 100.99,
+  "secs": 111
+ },
+ "F7_peg11": {
+  "n_free_conformers": 100,
+  "warhead_inchikey_counts_in_unspecified_free_ensemble": {
+   "GPSLYTIDVZDODP-HNSKJHPRSA-N": 46,
+   "GPSLYTIDVZDODP-QCKZDCLWSA-N": 54
+  },
+  "crystal_key": "GPSLYTIDVZDODP-HNSKJHPRSA-N",
+  "lowest_energy_unspecified_conformer_is_crystal_diastereomer": null,
+  "best_unspecified_key": "GPSLYTIDVZDODP-QCKZDCLWSA-N",
+  "Eref_unspecified": 113.27,
+  "Eref_crystal_warhead_S_glut": 107.03,
+  "Eref_crystal_warhead_R_glut": 115.78,
+  "secs": 136
+ }
+}

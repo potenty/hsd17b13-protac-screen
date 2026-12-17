@@ -1,0 +1,552 @@
+{
+ "C5-peg5": {
+  "human_published_pool": {
+   "n": 27,
+   "k": 17,
+   "k_filtered": 17,
+   "median": 14.0,
+   "dimer": 0,
+   "wilson": [
+    44,
+    78
+   ]
+  },
+  "human_dedup": {
+   "n": 27,
+   "k": 17,
+   "k_filtered": 17,
+   "median": 14.0,
+   "dimer": 0,
+   "wilson": [
+    44,
+    78
+   ]
+  },
+  "dog_published_pool": {
+   "n": 0,
+   "k": 0
+  },
+  "dog_dedup": {
+   "n": 0,
+   "k": 0
+  },
+  "n_runs_human": 2,
+  "n_runs_dog": 1
+ },
+ "C5-peg8": {
+  "human_published_pool": {
+   "n": 25,
+   "k": 8,
+   "k_filtered": 8,
+   "median": 17.0,
+   "dimer": 1,
+   "wilson": [
+    17,
+    52
+   ]
+  },
+  "human_dedup": {
+   "n": 25,
+   "k": 8,
+   "k_filtered": 8,
+   "median": 17.0,
+   "dimer": 1,
+   "wilson": [
+    17,
+    52
+   ]
+  },
+  "dog_published_pool": {
+   "n": 11,
+   "k": 7,
+   "k_filtered": 7,
+   "median": 14.4,
+   "dimer": 0,
+   "wilson": [
+    35,
+    85
+   ]
+  },
+  "dog_dedup": {
+   "n": 11,
+   "k": 7,
+   "k_filtered": 7,
+   "median": 14.4,
+   "dimer": 0,
+   "wilson": [
+    35,
+    85
+   ]
+  },
+  "n_runs_human": 2,
+  "n_runs_dog": 1
+ },
+ "C5-peg14": {
+  "human_published_pool": {
+   "n": 78,
+   "k": 11,
+   "k_filtered": 11,
+   "median": 21.8,
+   "dimer": 2,
+   "wilson": [
+    8,
+    24
+   ]
+  },
+  "human_dedup": {
+   "n": 50,
+   "k": 9,
+   "k_filtered": 9,
+   "median": 20.5,
+   "dimer": 1,
+   "wilson": [
+    10,
+    31
+   ]
+  },
+  "dog_published_pool": {
+   "n": 22,
+   "k": 1,
+   "k_filtered": 1,
+   "median": 27.0,
+   "dimer": 0,
+   "wilson": [
+    1,
+    22
+   ]
+  },
+  "dog_dedup": {
+   "n": 22,
+   "k": 1,
+   "k_filtered": 1,
+   "median": 27.0,
+   "dimer": 0,
+   "wilson": [
+    1,
+    22
+   ]
+  },
+  "n_runs_human": 4,
+  "n_runs_dog": 1
+ },
+ "F7-peg5": {
+  "human_published_pool": {
+   "n": 12,
+   "k": 6,
+   "k_filtered": 6,
+   "median": 14.6,
+   "dimer": 2,
+   "wilson": [
+    25,
+    75
+   ]
+  },
+  "human_dedup": {
+   "n": 12,
+   "k": 6,
+   "k_filtered": 6,
+   "median": 14.6,
+   "dimer": 2,
+   "wilson": [
+    25,
+    75
+   ]
+  },
+  "dog_published_pool": {
+   "n": 0,
+   "k": 0
+  },
+  "dog_dedup": {
+   "n": 0,
+   "k": 0
+  },
+  "n_runs_human": 2,
+  "n_runs_dog": 1
+ },
+ "F7-peg8": {
+  "human_published_pool": {
+   "n": 29,
+   "k": 5,
+   "k_filtered": 5,
+   "median": 18.9,
+   "dimer": 2,
+   "wilson": [
+    8,
+    35
+   ]
+  },
+  "human_dedup": {
+   "n": 29,
+   "k": 5,
+   "k_filtered": 5,
+   "median": 18.9,
+   "dimer": 2,
+   "wilson": [
+    8,
+    35
+   ]
+  },
+  "dog_published_pool": {
+   "n": 15,
+   "k": 5,
+   "k_filtered": 5,
+   "median": 17.0,
+   "dimer": 0,
+   "wilson": [
+    15,
+    58
+   ]
+  },
+  "dog_dedup": {
+   "n": 15,
+   "k": 5,
+   "k_filtered": 5,
+   "median": 17.0,
+   "dimer": 0,
+   "wilson": [
+    15,
+    58
+   ]
+  },
+  "n_runs_human": 2,
+  "n_runs_dog": 1
+ },
+ "F7-peg11": {
+  "human_published_pool": {
+   "n": 32,
+   "k": 9,
+   "k_filtered": 9,
+   "median": 20.8,
+   "dimer": 4,
+   "wilson": [
+    16,
+    45
+   ]
+  },
+  "human_dedup": {
+   "n": 32,
+   "k": 9,
+   "k_filtered": 9,
+   "median": 20.8,
+   "dimer": 4,
+   "wilson": [
+    16,
+    45
+   ]
+  },
+  "dog_published_pool": {
+   "n": 14,
+   "k": 3,
+   "k_filtered": 3,
+   "median": 18.5,
+   "dimer": 2,
+   "wilson": [
+    8,
+    48
+   ]
+  },
+  "dog_dedup": {
+   "n": 14,
+   "k": 3,
+   "k_filtered": 3,
+   "median": 18.5,
+   "dimer": 2,
+   "wilson": [
+    8,
+    48
+   ]
+  },
+  "n_runs_human": 2,
+  "n_runs_dog": 1
+ },
+ "F7-peg14": {
+  "human_published_pool": {
+   "n": 73,
+   "k": 9,
+   "k_filtered": 9,
+   "median": 22.8,
+   "dimer": 20,
+   "wilson": [
+    7,
+    22
+   ]
+  },
+  "human_dedup": {
+   "n": 46,
+   "k": 5,
+   "k_filtered": 5,
+   "median": 22.9,
+   "dimer": 12,
+   "wilson": [
+    5,
+    23
+   ]
+  },
+  "dog_published_pool": {
+   "n": 24,
+   "k": 1,
+   "k_filtered": 1,
+   "median": 23.3,
+   "dimer": 4,
+   "wilson": [
+    1,
+    20
+   ]
+  },
+  "dog_dedup": {
+   "n": 24,
+   "k": 1,
+   "k_filtered": 1,
+   "median": 23.3,
+   "dimer": 4,
+   "wilson": [
+    1,
+    20
+   ]
+  },
+  "n_runs_human": 4,
+  "n_runs_dog": 1
+ },
+ "F7-peg17": {
+  "human_published_pool": {
+   "n": 66,
+   "k": 5,
+   "k_filtered": 5,
+   "median": 23.9,
+   "dimer": 10,
+   "wilson": [
+    3,
+    17
+   ]
+  },
+  "human_dedup": {
+   "n": 42,
+   "k": 3,
+   "k_filtered": 3,
+   "median": 23.1,
+   "dimer": 8,
+   "wilson": [
+    2,
+    19
+   ]
+  },
+  "dog_published_pool": {
+   "n": 23,
+   "k": 2,
+   "k_filtered": 2,
+   "median": 24.7,
+   "dimer": 8,
+   "wilson": [
+    2,
+    27
+   ]
+  },
+  "dog_dedup": {
+   "n": 23,
+   "k": 2,
+   "k_filtered": 2,
+   "median": 24.7,
+   "dimer": 8,
+   "wilson": [
+    2,
+    27
+   ]
+  },
+  "n_runs_human": 4,
+  "n_runs_dog": 1
+ },
+ "C12-peg8": {
+  "human_published_pool": {
+   "n": 21,
+   "k": 4,
+   "k_filtered": 4,
+   "median": 16.3,
+   "dimer": 0,
+   "wilson": [
+    8,
+    40
+   ]
+  },
+  "human_dedup": {
+   "n": 21,
+   "k": 4,
+   "k_filtered": 4,
+   "median": 16.3,
+   "dimer": 0,
+   "wilson": [
+    8,
+    40
+   ]
+  },
+  "dog_published_pool": {
+   "n": 0,
+   "k": 0
+  },
+  "dog_dedup": {
+   "n": 0,
+   "k": 0
+  },
+  "n_runs_human": 2,
+  "n_runs_dog": 0
+ },
+ "C12-peg11": {
+  "human_published_pool": {
+   "n": 37,
+   "k": 8,
+   "k_filtered": 8,
+   "median": 18.0,
+   "dimer": 0,
+   "wilson": [
+    11,
+    37
+   ]
+  },
+  "human_dedup": {
+   "n": 37,
+   "k": 8,
+   "k_filtered": 8,
+   "median": 18.0,
+   "dimer": 0,
+   "wilson": [
+    11,
+    37
+   ]
+  },
+  "dog_published_pool": {
+   "n": 0,
+   "k": 0
+  },
+  "dog_dedup": {
+   "n": 0,
+   "k": 0
+  },
+  "n_runs_human": 2,
+  "n_runs_dog": 0
+ },
+ "C13-peg11": {
+  "human_published_pool": {
+   "n": 18,
+   "k": 2,
+   "k_filtered": 2,
+   "median": 19.9,
+   "dimer": 4,
+   "wilson": [
+    3,
+    33
+   ]
+  },
+  "human_dedup": {
+   "n": 18,
+   "k": 2,
+   "k_filtered": 2,
+   "median": 19.9,
+   "dimer": 4,
+   "wilson": [
+    3,
+    33
+   ]
+  },
+  "dog_published_pool": {
+   "n": 0,
+   "k": 0
+  },
+  "dog_dedup": {
+   "n": 0,
+   "k": 0
+  },
+  "n_runs_human": 2,
+  "n_runs_dog": 0
+ },
+ "C15-peg11": {
+  "human_published_pool": {
+   "n": 15,
+   "k": 2,
+   "k_filtered": 2,
+   "median": 22.6,
+   "dimer": 1,
+   "wilson": [
+    4,
+    38
+   ]
+  },
+  "human_dedup": {
+   "n": 15,
+   "k": 2,
+   "k_filtered": 2,
+   "median": 22.6,
+   "dimer": 1,
+   "wilson": [
+    4,
+    38
+   ]
+  },
+  "dog_published_pool": {
+   "n": 0,
+   "k": 0
+  },
+  "dog_dedup": {
+   "n": 0,
+   "k": 0
+  },
+  "n_runs_human": 2,
+  "n_runs_dog": 0
+ },
+ "lead_C5-peg8": {
+  "published_pool": {
+   "k": 15,
+   "n": 36,
+   "wilson": [
+    27,
+    58
+   ]
+  },
+  "dedup": {
+   "k": 15,
+   "n": 36,
+   "wilson": [
+    27,
+    58
+   ]
+  }
+ },
+ "fallback_F7-peg11": {
+  "published_pool": {
+   "k": 12,
+   "n": 46,
+   "wilson": [
+    16,
+    40
+   ]
+  },
+  "dedup": {
+   "k": 12,
+   "n": 46,
+   "wilson": [
+    16,
+    40
+   ]
+  }
+ },
+ "C5-peg8_sources": {
+  "humF": [
+   "scan2_humF.json"
+  ],
+  "humG": [
+   "scan2_humG.json"
+  ],
+  "dog": [
+   "scan_dog.json"
+  ]
+ },
+ "F7-peg11_sources": {
+  "humF": [
+   "scan_humF.json"
+  ],
+  "humG": [
+   "scan_humG.json"
+  ],
+  "dog": [
+   "scan_dog.json"
+  ]
+ }
+}

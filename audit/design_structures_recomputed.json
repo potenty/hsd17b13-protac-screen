@@ -1,0 +1,70 @@
+{
+ "C5-peg8": {
+  "smiles_crystal_cyclohexane_stereo_glutarimide_unspecified": "O=C1CCC(N2C(=O)c3cccc(NCCOCCOCCOc4cccc(OC[C@@H]5CC[C@](O)(CNC(=O)c6ccc(O)c(F)c6)CC5)c4F)c3C2=O)C(=O)N1",
+  "formula": "C40H44F2N4O11",
+  "MW": 794.8,
+  "cLogP": 3.33,
+  "CIP_assigned_atoms": [
+   [
+    4,
+    "r"
+   ],
+   [
+    8,
+    "r"
+   ]
+  ],
+  "n_unspecified_stereocentres": 1
+ },
+ "F7-peg11": {
+  "smiles_crystal_cyclohexane_stereo_glutarimide_unspecified": "O=C1CCC(N2C(=O)c3cccc(NCCOCCOCCOCCOc4ccccc4OC[C@@H]4CC[C@](O)(CNC(=O)c5ccc(O)c(F)c5)CC4)c3C2=O)C(=O)N1",
+  "formula": "C42H49FN4O12",
+  "MW": 820.9,
+  "cLogP": 3.2,
+  "CIP_assigned_atoms": [
+   [
+    4,
+    "r"
+   ],
+   [
+    8,
+    "r"
+   ]
+  ],
+  "n_unspecified_stereocentres": 1
+ },
+ "C12-peg11": {
+  "smiles_crystal_cyclohexane_stereo_glutarimide_unspecified": "O=C1CCC(N2C(=O)c3cccc(NCCOCCOCCOCCOC4C[C@@](O)(CNC(=O)c5ccc(O)c(F)c5)CC[C@H]4COc4ccccc4F)c3C2=O)C(=O)N1",
+  "formula": "C42H48F2N4O12",
+  "MW": 838.9,
+  "cLogP": 2.96,
+  "CIP_assigned_atoms": [
+   [
+    4,
+    "R"
+   ],
+   [
+    8,
+    "S"
+   ]
+  ],
+  "n_unspecified_stereocentres": 2
+ },
+ "C13-peg11": {
+  "smiles_crystal_cyclohexane_stereo_glutarimide_unspecified": "O=C1CCC(N2C(=O)c3cccc(NCCOCCOCCOCCOC4C[C@H](COc5ccccc5F)CC[C@]4(O)CNC(=O)c4ccc(O)c(F)c4)c3C2=O)C(=O)N1",
+  "formula": "C42H48F2N4O12",
+  "MW": 838.9,
+  "cLogP": 2.96,
+  "CIP_assigned_atoms": [
+   [
+    4,
+    "S"
+   ],
+   [
+    8,
+    "R"
+   ]
+  ],
+  "n_unspecified_stereocentres": 2
+ }
+}
