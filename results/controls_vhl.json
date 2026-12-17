@@ -1,0 +1,1 @@
+[{"pdb": "5T35", "ligand_chain": "D", "target": "A", "e3": "D", "free_atoms": 11, "embedded": 600, "clash_free": 33, "strain_min": 100.2, "strain_med": 116.2, "crystal_ends_fixed": 111.9}, {"pdb": "5T35", "ligand_chain": "H", "target": "E", "e3": "H", "free_atoms": 11, "embedded": 600, "clash_free": 24, "strain_min": 93.8, "strain_med": 100.3, "crystal_ends_fixed": 103.6}]
