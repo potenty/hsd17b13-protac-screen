@@ -1,0 +1,39 @@
+{
+ "ntr": 20000,
+ "nfine": 419,
+ "n_body_ok": 196,
+ "frac_survive": 0.02095,
+ "crystal_rigid_pass": true,
+ "crystal": {
+  "embedded": 30,
+  "clashfree": 25,
+  "best": 36.3
+ },
+ "pom_rmsd_quantiles": [
+  20.1,
+  23.0,
+  26.8,
+  30.2,
+  33.7,
+  37.7,
+  39.4
+ ],
+ "n_within_5A": 0,
+ "n_within_10A": 0,
+ "decoys": [
+  {
+   "embedded": 30,
+   "clashfree": 15,
+   "best": 43.8,
+   "pom_rmsd_to_crystal": 32.2
+  },
+  {
+   "embedded": 30,
+   "clashfree": 0,
+   "best": null,
+   "pom_rmsd_to_crystal": 36.4
+  }
+ ],
+ "Efree": 1.581179275597023,
+ "nb": 14
+}

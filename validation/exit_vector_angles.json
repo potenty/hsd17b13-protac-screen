@@ -1,0 +1,160 @@
+{
+ "YYC": [
+  {
+   "atom": "C7",
+   "angle_exit_vs_n": 38.0,
+   "height_above_plane": 0.6,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  },
+  {
+   "atom": "C1",
+   "angle_exit_vs_n": 57.0,
+   "height_above_plane": -0.1,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  },
+  {
+   "atom": "O20",
+   "angle_exit_vs_n": 68.0,
+   "height_above_plane": -7.4,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  },
+  {
+   "atom": "C4",
+   "angle_exit_vs_n": 141.0,
+   "height_above_plane": -3.9,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  },
+  {
+   "atom": "C17",
+   "angle_exit_vs_n": 58.0,
+   "height_above_plane": -4.9,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  },
+  {
+   "atom": "C6",
+   "angle_exit_vs_n": 76.0,
+   "height_above_plane": -1.0,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  },
+  {
+   "atom": "C27",
+   "angle_exit_vs_n": 97.0,
+   "height_above_plane": -12.0,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  },
+  {
+   "atom": "N21",
+   "angle_exit_vs_n": 103.0,
+   "height_above_plane": -9.9,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  },
+  {
+   "atom": "O10",
+   "angle_exit_vs_n": 79.0,
+   "height_above_plane": -3.1,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  },
+  {
+   "atom": "C14",
+   "angle_exit_vs_n": 168.0,
+   "height_above_plane": -9.3,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  },
+  {
+   "atom": "C31",
+   "angle_exit_vs_n": 123.0,
+   "height_above_plane": -8.0,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  },
+  {
+   "atom": "O9",
+   "angle_exit_vs_n": 81.0,
+   "height_above_plane": -3.2,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  }
+ ],
+ "YXW": [
+  {
+   "atom": "F7",
+   "angle_exit_vs_n": 137.0,
+   "height_above_plane": -13.4,
+   "dimer_survivors_10": 4,
+   "dimer_survivors_13": 18
+  },
+  {
+   "atom": "C5",
+   "angle_exit_vs_n": 91.0,
+   "height_above_plane": -11.4,
+   "dimer_survivors_10": 1,
+   "dimer_survivors_13": 4
+  },
+  {
+   "atom": "C13",
+   "angle_exit_vs_n": 106.0,
+   "height_above_plane": -15.5,
+   "dimer_survivors_10": 3,
+   "dimer_survivors_13": 23
+  },
+  {
+   "atom": "C2",
+   "angle_exit_vs_n": 89.0,
+   "height_above_plane": -11.4,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  },
+  {
+   "atom": "C12",
+   "angle_exit_vs_n": 27.0,
+   "height_above_plane": -12.9,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  },
+  {
+   "atom": "C1",
+   "angle_exit_vs_n": 42.0,
+   "height_above_plane": -9.2,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  },
+  {
+   "atom": "C15",
+   "angle_exit_vs_n": 158.0,
+   "height_above_plane": -17.6,
+   "dimer_survivors_10": 1,
+   "dimer_survivors_13": 29
+  },
+  {
+   "atom": "O21",
+   "angle_exit_vs_n": 20.0,
+   "height_above_plane": -12.6,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  },
+  {
+   "atom": "C23",
+   "angle_exit_vs_n": 23.0,
+   "height_above_plane": -11.6,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  },
+  {
+   "atom": "F29",
+   "angle_exit_vs_n": 38.0,
+   "height_above_plane": -12.1,
+   "dimer_survivors_10": 0,
+   "dimer_survivors_13": 0
+  }
+ ]
+}

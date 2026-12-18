@@ -1,0 +1,302 @@
+{
+ "exit_proj_seed2026": {
+  "YYC": {
+   "atoms": "all 12",
+   "body_ok": 1201,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "retention_pct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1,
+    0.0,
+    0.0
+   ],
+   "shift": {
+    "-10": {
+     "dimer": 0,
+     "chainA": 0,
+     "any_dir": 0,
+     "combos_dimer": 0,
+     "combos_any": 0,
+     "ncombos": 24
+    },
+    "-5": {
+     "dimer": 0,
+     "chainA": 0,
+     "any_dir": 1,
+     "combos_dimer": 0,
+     "combos_any": 1,
+     "ncombos": 24
+    },
+    "0": {
+     "dimer": 0,
+     "chainA": 0,
+     "any_dir": 1,
+     "combos_dimer": 0,
+     "combos_any": 1,
+     "ncombos": 24
+    },
+    "5": {
+     "dimer": 0,
+     "chainA": 0,
+     "any_dir": 3,
+     "combos_dimer": 0,
+     "combos_any": 2,
+     "ncombos": 24
+    },
+    "10": {
+     "dimer": 0,
+     "chainA": 0,
+     "any_dir": 5,
+     "combos_dimer": 0,
+     "combos_any": 2,
+     "ncombos": 24
+    },
+    "15": {
+     "dimer": 0,
+     "chainA": 0,
+     "any_dir": 7,
+     "combos_dimer": 0,
+     "combos_any": 4,
+     "ncombos": 24
+    }
+   }
+  },
+  "YXW": {
+   "atoms": "F7,C5,C13",
+   "body_ok": 2283,
+   "per_dir": [
+    53,
+    0,
+    0,
+    0,
+    49,
+    441,
+    395,
+    28
+   ],
+   "retention_pct": [
+    2.3,
+    0.0,
+    0.0,
+    0.0,
+    2.1,
+    19.3,
+    17.3,
+    1.2
+   ],
+   "shift": {
+    "-10": {
+     "dimer": 6,
+     "chainA": 0,
+     "any_dir": 202,
+     "combos_dimer": 2,
+     "combos_any": 6,
+     "ncombos": 6
+    },
+    "-5": {
+     "dimer": 20,
+     "chainA": 0,
+     "any_dir": 360,
+     "combos_dimer": 4,
+     "combos_any": 6,
+     "ncombos": 6
+    },
+    "0": {
+     "dimer": 53,
+     "chainA": 0,
+     "any_dir": 537,
+     "combos_dimer": 6,
+     "combos_any": 6,
+     "ncombos": 6
+    },
+    "5": {
+     "dimer": 99,
+     "chainA": 2,
+     "any_dir": 674,
+     "combos_dimer": 6,
+     "combos_any": 6,
+     "ncombos": 6
+    },
+    "10": {
+     "dimer": 170,
+     "chainA": 4,
+     "any_dir": 815,
+     "combos_dimer": 6,
+     "combos_any": 6,
+     "ncombos": 6
+    },
+    "15": {
+     "dimer": 249,
+     "chainA": 10,
+     "any_dir": 960,
+     "combos_dimer": 6,
+     "combos_any": 6,
+     "ncombos": 6
+    }
+   }
+  }
+ },
+ "exit_proj_seed31": {
+  "YYC": {
+   "atoms": "all 12",
+   "body_ok": 1110,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "retention_pct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1,
+    0.1,
+    0.0
+   ],
+   "shift": {
+    "-10": {
+     "dimer": 0,
+     "chainA": 0,
+     "any_dir": 0,
+     "combos_dimer": 0,
+     "combos_any": 0,
+     "ncombos": 24
+    },
+    "-5": {
+     "dimer": 0,
+     "chainA": 0,
+     "any_dir": 0,
+     "combos_dimer": 0,
+     "combos_any": 0,
+     "ncombos": 24
+    },
+    "0": {
+     "dimer": 0,
+     "chainA": 0,
+     "any_dir": 1,
+     "combos_dimer": 0,
+     "combos_any": 1,
+     "ncombos": 24
+    },
+    "5": {
+     "dimer": 0,
+     "chainA": 0,
+     "any_dir": 1,
+     "combos_dimer": 0,
+     "combos_any": 1,
+     "ncombos": 24
+    },
+    "10": {
+     "dimer": 0,
+     "chainA": 0,
+     "any_dir": 4,
+     "combos_dimer": 0,
+     "combos_any": 2,
+     "ncombos": 24
+    },
+    "15": {
+     "dimer": 0,
+     "chainA": 0,
+     "any_dir": 5,
+     "combos_dimer": 0,
+     "combos_any": 3,
+     "ncombos": 24
+    }
+   }
+  },
+  "YXW": {
+   "atoms": "F7,C5,C13",
+   "body_ok": 2279,
+   "per_dir": [
+    62,
+    0,
+    0,
+    1,
+    57,
+    441,
+    391,
+    24
+   ],
+   "retention_pct": [
+    2.7,
+    0.0,
+    0.0,
+    0.0,
+    2.5,
+    19.4,
+    17.2,
+    1.1
+   ],
+   "shift": {
+    "-10": {
+     "dimer": 8,
+     "chainA": 0,
+     "any_dir": 185,
+     "combos_dimer": 2,
+     "combos_any": 6,
+     "ncombos": 6
+    },
+    "-5": {
+     "dimer": 26,
+     "chainA": 0,
+     "any_dir": 345,
+     "combos_dimer": 3,
+     "combos_any": 6,
+     "ncombos": 6
+    },
+    "0": {
+     "dimer": 62,
+     "chainA": 0,
+     "any_dir": 536,
+     "combos_dimer": 5,
+     "combos_any": 6,
+     "ncombos": 6
+    },
+    "5": {
+     "dimer": 108,
+     "chainA": 4,
+     "any_dir": 683,
+     "combos_dimer": 6,
+     "combos_any": 6,
+     "ncombos": 6
+    },
+    "10": {
+     "dimer": 163,
+     "chainA": 11,
+     "any_dir": 823,
+     "combos_dimer": 6,
+     "combos_any": 6,
+     "ncombos": 6
+    },
+    "15": {
+     "dimer": 236,
+     "chainA": 19,
+     "any_dir": 977,
+     "combos_dimer": 6,
+     "combos_any": 6,
+     "ncombos": 6
+    }
+   }
+  }
+ }
+}

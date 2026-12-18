@@ -1,0 +1,6 @@
+exit atom (16, 17) attach atom 33 tether bonds 14 reach 17.5
+random trials 100000 rigid survivors 2098 | kept with body clash filter 888 t 7
+crystal placement passes rigid clash filter: True closest approach 2.74
+Efree 1.6
+crystal placement, 30 conformers: {'embedded': 30, 'clashfree': 25, 'best': 36.3}
+DONE

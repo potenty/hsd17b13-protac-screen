@@ -1,0 +1,224 @@
+{
+ "humF-C5-peg8": {
+  "n": 10,
+  "per_dir_consistent": [
+   0,
+   0,
+   0,
+   0,
+   7,
+   6,
+   0,
+   0
+  ],
+  "per_dir_old": [
+   0,
+   0,
+   0,
+   0,
+   10,
+   9,
+   0,
+   0
+  ],
+  "per_dir_reach_rows": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   3,
+   0,
+   0
+  ],
+  "n_reach": 3,
+  "ndirs_median": 1.0,
+  "ndirs_reach_median": 2.0,
+  "reach_rows_in_dimer": 0
+ },
+ "humG-C5-peg8": {
+  "n": 15,
+  "per_dir_consistent": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   2,
+   15,
+   4
+  ],
+  "per_dir_old": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   5,
+   15,
+   4
+  ],
+  "per_dir_reach_rows": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   2,
+   5,
+   4
+  ],
+  "n_reach": 5,
+  "ndirs_median": 1.0,
+  "ndirs_reach_median": 2.0,
+  "reach_rows_in_dimer": 1
+ },
+ "dog-C5-peg8": {
+  "n": 11,
+  "per_dir_consistent": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   11,
+   0
+  ],
+  "per_dir_old": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   9,
+   11,
+   4
+  ],
+  "per_dir_reach_rows": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   7,
+   0
+  ],
+  "n_reach": 7,
+  "ndirs_median": 1.0,
+  "ndirs_reach_median": 1.0,
+  "reach_rows_in_dimer": 0
+ },
+ "humF-F7-peg11": {
+  "n": 18,
+  "per_dir_consistent": [
+   2,
+   0,
+   0,
+   0,
+   12,
+   14,
+   3,
+   0
+  ],
+  "per_dir_old": [
+   2,
+   0,
+   0,
+   0,
+   14,
+   18,
+   6,
+   0
+  ],
+  "per_dir_reach_rows": [
+   1,
+   0,
+   0,
+   0,
+   3,
+   3,
+   2,
+   0
+  ],
+  "n_reach": 4,
+  "ndirs_median": 1.0,
+  "ndirs_reach_median": 2.0,
+  "reach_rows_in_dimer": 1
+ },
+ "humG-F7-peg11": {
+  "n": 14,
+  "per_dir_consistent": [
+   2,
+   0,
+   0,
+   0,
+   0,
+   1,
+   14,
+   10
+  ],
+  "per_dir_old": [
+   2,
+   0,
+   0,
+   0,
+   0,
+   9,
+   14,
+   10
+  ],
+  "per_dir_reach_rows": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   3
+  ],
+  "n_reach": 5,
+  "ndirs_median": 2.0,
+  "ndirs_reach_median": 2.0,
+  "reach_rows_in_dimer": 1
+ },
+ "dog-F7-peg11": {
+  "n": 14,
+  "per_dir_consistent": [
+   2,
+   0,
+   0,
+   0,
+   1,
+   11,
+   12,
+   2
+  ],
+  "per_dir_old": [
+   2,
+   0,
+   0,
+   0,
+   0,
+   12,
+   13,
+   7
+  ],
+  "per_dir_reach_rows": [
+   2,
+   0,
+   0,
+   0,
+   1,
+   2,
+   3,
+   2
+  ],
+  "n_reach": 3,
+  "ndirs_median": 2.0,
+  "ndirs_reach_median": 4.0,
+  "reach_rows_in_dimer": 2
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "YYC": {
+  "anchor_centroid": [
+   10.5,
+   0.7,
+   19.1
+  ],
+  "core_centroid_dist_to_origin": null,
+  "rows": [
+   {
+    "tilt": 0,
+    "angle": 20.0,
+    "plane_used_in_exit_scan": -5.01,
+    "plane_if_consistent": -0.26,
+    "offset_A": -4.74
+   },
+   {
+    "tilt": 1,
+    "angle": 20.0,
+    "plane_used_in_exit_scan": -5.01,
+    "plane_if_consistent": 2.56,
+    "offset_A": -7.56
+   },
+   {
+    "tilt": 2,
+    "angle": 20.0,
+    "plane_used_in_exit_scan": -5.01,
+    "plane_if_consistent": -3.21,
+    "offset_A": -1.8
+   },
+   {
+    "tilt": 3,
+    "angle": 20.0,
+    "plane_used_in_exit_scan": -5.01,
+    "plane_if_consistent": -9.17,
+    "offset_A": 4.17
+   },
+   {
+    "tilt": 4,
+    "angle": 20.0,
+    "plane_used_in_exit_scan": -5.01,
+    "plane_if_consistent": -12.61,
+    "offset_A": 7.61
+   },
+   {
+    "tilt": 5,
+    "angle": 20.0,
+    "plane_used_in_exit_scan": -5.01,
+    "plane_if_consistent": -7.73,
+    "offset_A": 2.73
+   }
+  ]
+ },
+ "YXW": {
+  "anchor_centroid": [
+   22.4,
+   11.5,
+   70.3
+  ],
+  "core_centroid_dist_to_origin": null,
+  "rows": [
+   {
+    "tilt": 0,
+    "angle": 20.0,
+    "plane_used_in_exit_scan": -27.31,
+    "plane_if_consistent": -19.16,
+    "offset_A": -8.15
+   },
+   {
+    "tilt": 1,
+    "angle": 20.0,
+    "plane_used_in_exit_scan": -27.31,
+    "plane_if_consistent": -2.73,
+    "offset_A": -24.58
+   },
+   {
+    "tilt": 2,
+    "angle": 20.0,
+    "plane_used_in_exit_scan": -27.31,
+    "plane_if_consistent": -9.66,
+    "offset_A": -17.65
+   },
+   {
+    "tilt": 3,
+    "angle": 20.0,
+    "plane_used_in_exit_scan": -27.31,
+    "plane_if_consistent": -33.01,
+    "offset_A": 5.7
+   },
+   {
+    "tilt": 4,
+    "angle": 20.0,
+    "plane_used_in_exit_scan": -27.31,
+    "plane_if_consistent": -49.85,
+    "offset_A": 22.54
+   },
+   {
+    "tilt": 5,
+    "angle": 20.0,
+    "plane_used_in_exit_scan": -27.31,
+    "plane_if_consistent": -43.4,
+    "offset_A": 16.09
+   }
+  ]
+ }
+}

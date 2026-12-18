@@ -1,0 +1,233 @@
+{
+ "C12-peg11": {
+  "n": 37,
+  "reach": 8,
+  "dimer_ok": 0,
+  "reach_and_dimer": 0,
+  "chainA_ok": 0,
+  "joint_wilson": [
+   0,
+   9
+  ]
+ },
+ "C12-peg14": {
+  "n": 34,
+  "reach": 4,
+  "dimer_ok": 0,
+  "reach_and_dimer": 0,
+  "chainA_ok": 0,
+  "joint_wilson": [
+   0,
+   10
+  ]
+ },
+ "C12-peg17": {
+  "n": 34,
+  "reach": 5,
+  "dimer_ok": 2,
+  "reach_and_dimer": 0,
+  "chainA_ok": 0,
+  "joint_wilson": [
+   0,
+   10
+  ]
+ },
+ "C12-peg5": {
+  "n": 1,
+  "reach": 1,
+  "dimer_ok": 0,
+  "reach_and_dimer": 0,
+  "chainA_ok": 0,
+  "joint_wilson": [
+   0,
+   79
+  ]
+ },
+ "C12-peg8": {
+  "n": 21,
+  "reach": 4,
+  "dimer_ok": 0,
+  "reach_and_dimer": 0,
+  "chainA_ok": 0,
+  "joint_wilson": [
+   0,
+   15
+  ]
+ },
+ "C13-peg11": {
+  "n": 18,
+  "reach": 2,
+  "dimer_ok": 4,
+  "reach_and_dimer": 0,
+  "chainA_ok": 2,
+  "joint_wilson": [
+   0,
+   18
+  ]
+ },
+ "C13-peg14": {
+  "n": 18,
+  "reach": 1,
+  "dimer_ok": 6,
+  "reach_and_dimer": 1,
+  "chainA_ok": 3,
+  "joint_wilson": [
+   1,
+   26
+  ]
+ },
+ "C13-peg17": {
+  "n": 19,
+  "reach": 2,
+  "dimer_ok": 5,
+  "reach_and_dimer": 1,
+  "chainA_ok": 3,
+  "joint_wilson": [
+   1,
+   25
+  ]
+ },
+ "C15-peg11": {
+  "n": 15,
+  "reach": 2,
+  "dimer_ok": 1,
+  "reach_and_dimer": 0,
+  "chainA_ok": 1,
+  "joint_wilson": [
+   0,
+   20
+  ]
+ },
+ "C15-peg14": {
+  "n": 1,
+  "reach": 0,
+  "dimer_ok": 0,
+  "reach_and_dimer": 0,
+  "chainA_ok": 0,
+  "joint_wilson": [
+   0,
+   79
+  ]
+ },
+ "C15-peg17": {
+  "n": 4,
+  "reach": 0,
+  "dimer_ok": 1,
+  "reach_and_dimer": 0,
+  "chainA_ok": 1,
+  "joint_wilson": [
+   0,
+   49
+  ]
+ },
+ "C5-peg11": {
+  "n": 27,
+  "reach": 5,
+  "dimer_ok": 2,
+  "reach_and_dimer": 1,
+  "chainA_ok": 0,
+  "joint_wilson": [
+   1,
+   18
+  ]
+ },
+ "C5-peg14": {
+  "n": 72,
+  "reach": 10,
+  "dimer_ok": 1,
+  "reach_and_dimer": 0,
+  "chainA_ok": 0,
+  "joint_wilson": [
+   0,
+   5
+  ]
+ },
+ "C5-peg17": {
+  "n": 31,
+  "reach": 2,
+  "dimer_ok": 3,
+  "reach_and_dimer": 0,
+  "chainA_ok": 1,
+  "joint_wilson": [
+   0,
+   11
+  ]
+ },
+ "C5-peg5": {
+  "n": 27,
+  "reach": 17,
+  "dimer_ok": 0,
+  "reach_and_dimer": 0,
+  "chainA_ok": 0,
+  "joint_wilson": [
+   0,
+   12
+  ]
+ },
+ "C5-peg8": {
+  "n": 36,
+  "reach": 15,
+  "dimer_ok": 1,
+  "reach_and_dimer": 1,
+  "chainA_ok": 0,
+  "joint_wilson": [
+   0,
+   14
+  ]
+ },
+ "F7-peg11": {
+  "n": 46,
+  "reach": 12,
+  "dimer_ok": 6,
+  "reach_and_dimer": 4,
+  "chainA_ok": 0,
+  "joint_wilson": [
+   3,
+   20
+  ]
+ },
+ "F7-peg14": {
+  "n": 70,
+  "reach": 6,
+  "dimer_ok": 16,
+  "reach_and_dimer": 2,
+  "chainA_ok": 0,
+  "joint_wilson": [
+   1,
+   10
+  ]
+ },
+ "F7-peg17": {
+  "n": 65,
+  "reach": 5,
+  "dimer_ok": 16,
+  "reach_and_dimer": 3,
+  "chainA_ok": 4,
+  "joint_wilson": [
+   2,
+   13
+  ]
+ },
+ "F7-peg5": {
+  "n": 12,
+  "reach": 6,
+  "dimer_ok": 2,
+  "reach_and_dimer": 2,
+  "chainA_ok": 0,
+  "joint_wilson": [
+   5,
+   45
+  ]
+ },
+ "F7-peg8": {
+  "n": 44,
+  "reach": 10,
+  "dimer_ok": 2,
+  "reach_and_dimer": 1,
+  "chainA_ok": 0,
+  "joint_wilson": [
+   0,
+   12
+  ]
+ }
+}

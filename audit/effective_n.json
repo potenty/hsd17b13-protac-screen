@@ -1,0 +1,260 @@
+{
+ "C5-peg8": {
+  "n": 36,
+  "k": 15,
+  "wilson": [
+   27,
+   58
+  ],
+  "per_source_share": {
+   "humF": 30,
+   "humG": 33,
+   "dog": 64
+  },
+  "clusters_rms2": {
+   "n_clusters": 30,
+   "k_clusters": 11,
+   "wilson": [
+    22,
+    54
+   ]
+  },
+  "clusters_rms4": {
+   "n_clusters": 21,
+   "k_clusters": 11,
+   "wilson": [
+    32,
+    72
+   ]
+  },
+  "clusters_rms6": {
+   "n_clusters": 16,
+   "k_clusters": 10,
+   "wilson": [
+    39,
+    82
+   ]
+  }
+ },
+ "F7-peg11": {
+  "n": 46,
+  "k": 12,
+  "wilson": [
+   16,
+   40
+  ],
+  "per_source_share": {
+   "humF": 22,
+   "humG": 36,
+   "dog": 21
+  },
+  "clusters_rms2": {
+   "n_clusters": 43,
+   "k_clusters": 12,
+   "wilson": [
+    17,
+    43
+   ]
+  },
+  "clusters_rms4": {
+   "n_clusters": 31,
+   "k_clusters": 11,
+   "wilson": [
+    21,
+    53
+   ]
+  },
+  "clusters_rms6": {
+   "n_clusters": 26,
+   "k_clusters": 10,
+   "wilson": [
+    22,
+    57
+   ]
+  }
+ },
+ "C5-peg14": {
+  "n": 72,
+  "k": 10,
+  "wilson": [
+   8,
+   24
+  ],
+  "per_source_share": {
+   "dog": 5,
+   "humF": 21,
+   "humG": 14
+  },
+  "clusters_rms2": {
+   "n_clusters": 67,
+   "k_clusters": 10,
+   "wilson": [
+    8,
+    25
+   ]
+  },
+  "clusters_rms4": {
+   "n_clusters": 45,
+   "k_clusters": 9,
+   "wilson": [
+    11,
+    34
+   ]
+  },
+  "clusters_rms6": {
+   "n_clusters": 31,
+   "k_clusters": 7,
+   "wilson": [
+    11,
+    40
+   ]
+  }
+ },
+ "F7-peg14": {
+  "n": 70,
+  "k": 6,
+  "wilson": [
+   4,
+   17
+  ],
+  "per_source_share": {
+   "dog": 4,
+   "humF": 12,
+   "humG": 10
+  },
+  "clusters_rms2": {
+   "n_clusters": 65,
+   "k_clusters": 6,
+   "wilson": [
+    4,
+    19
+   ]
+  },
+  "clusters_rms4": {
+   "n_clusters": 44,
+   "k_clusters": 6,
+   "wilson": [
+    6,
+    27
+   ]
+  },
+  "clusters_rms6": {
+   "n_clusters": 35,
+   "k_clusters": 6,
+   "wilson": [
+    8,
+    33
+   ]
+  }
+ },
+ "F7-peg17": {
+  "n": 65,
+  "k": 5,
+  "wilson": [
+   3,
+   17
+  ],
+  "per_source_share": {
+   "dog": 9,
+   "humF": 10,
+   "humG": 5
+  },
+  "clusters_rms2": {
+   "n_clusters": 58,
+   "k_clusters": 5,
+   "wilson": [
+    4,
+    19
+   ]
+  },
+  "clusters_rms4": {
+   "n_clusters": 44,
+   "k_clusters": 5,
+   "wilson": [
+    5,
+    24
+   ]
+  },
+  "clusters_rms6": {
+   "n_clusters": 34,
+   "k_clusters": 5,
+   "wilson": [
+    6,
+    30
+   ]
+  }
+ },
+ "C5-peg5": {
+  "n": 27,
+  "k": 17,
+  "wilson": [
+   44,
+   78
+  ],
+  "per_source_share": {
+   "humF": 85,
+   "humG": 43
+  },
+  "clusters_rms2": {
+   "n_clusters": 18,
+   "k_clusters": 11,
+   "wilson": [
+    39,
+    80
+   ]
+  },
+  "clusters_rms4": {
+   "n_clusters": 10,
+   "k_clusters": 6,
+   "wilson": [
+    31,
+    83
+   ]
+  },
+  "clusters_rms6": {
+   "n_clusters": 6,
+   "k_clusters": 4,
+   "wilson": [
+    30,
+    90
+   ]
+  }
+ },
+ "F7-peg8": {
+  "n": 44,
+  "k": 10,
+  "wilson": [
+   13,
+   37
+  ],
+  "per_source_share": {
+   "humF": 21,
+   "humG": 13,
+   "dog": 33
+  },
+  "clusters_rms2": {
+   "n_clusters": 37,
+   "k_clusters": 9,
+   "wilson": [
+    13,
+    40
+   ]
+  },
+  "clusters_rms4": {
+   "n_clusters": 24,
+   "k_clusters": 6,
+   "wilson": [
+    12,
+    45
+   ]
+  },
+  "clusters_rms6": {
+   "n_clusters": 16,
+   "k_clusters": 6,
+   "wilson": [
+    18,
+    61
+   ]
+  }
+ }
+}

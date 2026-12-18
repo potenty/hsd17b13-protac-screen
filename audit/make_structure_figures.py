@@ -39,8 +39,8 @@ def render(mol,notes,size=(1800,1000),hlr=0.28):
     d.DrawMolecule(m,highlightAtoms=list(hl),highlightAtomColors=hl,highlightBonds=[],highlightAtomRadii={i:hlr for i in hl}); d.FinishDrawing()
     return crop(Image.open(io.BytesIO(d.GetDrawingText())).convert("RGB"))[0]
 def gallery(outpdf,outpng,outjson):
-    panels=[("C5","peg8","a  C5-PEG8 (working lead)"),("F7","peg11","b  F7-PEG11 (fallback)"),("C12","peg11","c  C12-PEG11"),("C13","peg11","d  C13-PEG11")]
-    info={}; fig,axs=plt.subplots(2,2,figsize=(7.2,5.2),gridspec_kw={"hspace":0.10,"wspace":0.04})
+    panels=[("C5","peg8","a  C5-PEG8"),("F7","peg11","b  F7-PEG11")]
+    info={}; fig,axs=plt.subplots(1,2,figsize=(4.8,2.0),gridspec_kw={"wspace":0.03})
     for ax,(at,lk,t) in zip(axs.ravel(),panels):
         full=build(at,lk); ao=attach_o(full); mm=Chem.Mol(full); rdCIPLabeler.AssignCIPLabels(mm)
         cip=[(a.GetIdx(),a.GetProp("_CIPCode")) for a in mm.GetAtoms() if a.HasProp("_CIPCode")]
@@ -49,9 +49,9 @@ def gallery(outpdf,outpng,outjson):
         mw=Descriptors.MolWt(full); lp=Crippen.MolLogP(full)
         info[f"{at}-{lk}"]=dict(smiles_crystal_cyclohexane_stereo_glutarimide_unspecified=Chem.MolToSmiles(clean),formula=rdMolDescriptors.CalcMolFormula(full),
             MW=round(mw,1),cLogP=round(lp,2),CIP_assigned_atoms=cip,n_unspecified_stereocentres=len(Chem.FindMolChiralCenters(full,includeUnassigned=True,useLegacyImplementation=False))-len(cip))
-        ax.imshow(render(full,{ao:at})); ax.axis("off"); ax.set_title(f"{t}, MW {mw:.1f}, cLogP {lp:.2f}",fontsize=7.5,loc="left",pad=2)
-    fig.legend(handles=[mp.Patch(color=cols[0],label="compound 1 warhead"),mp.Patch(color=cols[1],label="ether O (labelled with its carbon) and PEG linker"),mp.Patch(color=cols[2],label="pomalidomide")],loc="lower center",ncol=3,fontsize=7.5,frameon=False)
-    fig.subplots_adjust(left=0.01,right=0.99,top=0.95,bottom=0.06)
+        ax.imshow(render(full,{ao:at})); ax.axis("off"); ax.set_title(f"{t}\nMW {mw:.0f}, cLogP {lp:.2f}",fontsize=5.6,loc="left",pad=2)
+    fig.legend(handles=[mp.Patch(color=cols[0],label="compound 1 warhead"),mp.Patch(color=cols[1],label="ether O (labelled with its carbon) and PEG linker"),mp.Patch(color=cols[2],label="pomalidomide")],loc="lower center",ncol=3,fontsize=5.6,frameon=False)
+    fig.subplots_adjust(left=0.01,right=0.99,top=0.86,bottom=0.09)
     # Methods:
     # 1. Each design = crystal-stereo compound 1 warhead (YXW; cyclohexane (1r,4r) checked against the RCSB definition and 8G89/8G93 coordinates), an ether O at the named atom, the linker string, 4-amino-pomalidomide.
     # 2. Atoms coloured by fragment; the attachment ether O carries its carbon label. Glutarimide and any new ether-bearing ring stereocentre (C12, C13) are left unspecified in the drawing.
@@ -83,5 +83,5 @@ def warheads(outpdf,outpng):
     fig.savefig(outpdf,bbox_inches="tight"); fig.savefig(outpng,dpi=130,bbox_inches="tight"); plt.close(fig)
 if __name__=="__main__":
     os.makedirs("audit",exist_ok=True)
-    print(json.dumps(gallery("paper/fig_gallery.pdf",".cache/fig_gallery_prev.png","audit/design_structures_recomputed.json"),indent=0)[:200])
-    warheads("paper/fig_warheads.pdf",".cache/fig_warheads_prev.png")
+    print(json.dumps(gallery("paper/fig_gallery2.pdf",".cache/fig_gallery2_prev.png","audit/design_structures_recomputed2.json"),indent=0)[:200])
+    pass

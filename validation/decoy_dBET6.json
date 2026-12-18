@@ -1,0 +1,207 @@
+{
+ "ntr": 100000,
+ "nfine": 2098,
+ "n_body_ok": 888,
+ "frac_survive": 0.02098,
+ "crystal_rigid_pass": true,
+ "crystal": {
+  "embedded": 30,
+  "clashfree": 25,
+  "best": 36.3
+ },
+ "pom_rmsd_quantiles": [
+  18.2,
+  23.4,
+  27.4,
+  30.9,
+  34.1,
+  37.5,
+  39.7
+ ],
+ "n_within_5A": 0,
+ "n_within_10A": 0,
+ "decoys": [
+  {
+   "embedded": 30,
+   "clashfree": 0,
+   "best": null,
+   "pom_rmsd_to_crystal": 37.7
+  },
+  {
+   "embedded": 30,
+   "clashfree": 2,
+   "best": 43.8,
+   "pom_rmsd_to_crystal": 27.6
+  },
+  {
+   "embedded": 30,
+   "clashfree": 25,
+   "best": 42.7,
+   "pom_rmsd_to_crystal": 29.7
+  },
+  {
+   "embedded": 30,
+   "clashfree": 0,
+   "best": null,
+   "pom_rmsd_to_crystal": 38.1
+  },
+  {
+   "embedded": 30,
+   "clashfree": 0,
+   "best": null,
+   "pom_rmsd_to_crystal": 32.1
+  },
+  {
+   "embedded": 30,
+   "clashfree": 12,
+   "best": 40.5,
+   "pom_rmsd_to_crystal": 34.8
+  },
+  {
+   "embedded": 30,
+   "clashfree": 6,
+   "best": 39.6,
+   "pom_rmsd_to_crystal": 19.9
+  },
+  {
+   "embedded": 30,
+   "clashfree": 11,
+   "best": 43.7,
+   "pom_rmsd_to_crystal": 29.3
+  },
+  {
+   "embedded": 30,
+   "clashfree": 18,
+   "best": 40.9,
+   "pom_rmsd_to_crystal": 30.5
+  },
+  {
+   "embedded": 30,
+   "clashfree": 0,
+   "best": null,
+   "pom_rmsd_to_crystal": 35.6
+  },
+  {
+   "embedded": 30,
+   "clashfree": 1,
+   "best": 48.6,
+   "pom_rmsd_to_crystal": 35.7
+  },
+  {
+   "embedded": 30,
+   "clashfree": 22,
+   "best": 37.9,
+   "pom_rmsd_to_crystal": 29.5
+  },
+  {
+   "embedded": 30,
+   "clashfree": 13,
+   "best": 41.5,
+   "pom_rmsd_to_crystal": 33.8
+  },
+  {
+   "embedded": 30,
+   "clashfree": 15,
+   "best": 37.9,
+   "pom_rmsd_to_crystal": 25.2
+  },
+  {
+   "embedded": 30,
+   "clashfree": 23,
+   "best": 40.7,
+   "pom_rmsd_to_crystal": 28.4
+  },
+  {
+   "embedded": 30,
+   "clashfree": 29,
+   "best": 41.7,
+   "pom_rmsd_to_crystal": 34.5
+  },
+  {
+   "embedded": 30,
+   "clashfree": 0,
+   "best": null,
+   "pom_rmsd_to_crystal": 28.3
+  },
+  {
+   "embedded": 30,
+   "clashfree": 27,
+   "best": 39.9,
+   "pom_rmsd_to_crystal": 30.7
+  },
+  {
+   "embedded": 30,
+   "clashfree": 12,
+   "best": 37.6,
+   "pom_rmsd_to_crystal": 32.5
+  },
+  {
+   "embedded": 30,
+   "clashfree": 0,
+   "best": null,
+   "pom_rmsd_to_crystal": 31.8
+  },
+  {
+   "embedded": 30,
+   "clashfree": 8,
+   "best": 46.4,
+   "pom_rmsd_to_crystal": 30.6
+  },
+  {
+   "embedded": 30,
+   "clashfree": 8,
+   "best": 41.6,
+   "pom_rmsd_to_crystal": 34.8
+  },
+  {
+   "embedded": 30,
+   "clashfree": 0,
+   "best": null,
+   "pom_rmsd_to_crystal": 31.7
+  },
+  {
+   "embedded": 30,
+   "clashfree": 18,
+   "best": 40.7,
+   "pom_rmsd_to_crystal": 31.5
+  },
+  {
+   "embedded": 30,
+   "clashfree": 8,
+   "best": 41.8,
+   "pom_rmsd_to_crystal": 36.0
+  },
+  {
+   "embedded": 30,
+   "clashfree": 26,
+   "best": 38.0,
+   "pom_rmsd_to_crystal": 26.2
+  },
+  {
+   "embedded": 30,
+   "clashfree": 23,
+   "best": 41.8,
+   "pom_rmsd_to_crystal": 31.4
+  },
+  {
+   "embedded": 30,
+   "clashfree": 4,
+   "best": 46.9,
+   "pom_rmsd_to_crystal": 35.2
+  },
+  {
+   "embedded": 30,
+   "clashfree": 21,
+   "best": 41.4,
+   "pom_rmsd_to_crystal": 32.3
+  },
+  {
+   "embedded": 30,
+   "clashfree": 5,
+   "best": 44.9,
+   "pom_rmsd_to_crystal": 36.2
+  }
+ ],
+ "Efree": 1.581179275597023,
+ "nb": 14
+}
