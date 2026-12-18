@@ -1,0 +1,170 @@
+\documentclass[runningheads]{llncs}
+%
+% ICCABS 2027 (Springer LNCS format, Track 1 extended abstract, up to 10 pages).
+%
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{url}
+\usepackage{seqsplit}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\doi}[1]{\url{https://doi.org/#1}}
+
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}\setlength{\floatsep}{8pt plus 2pt minus 2pt}\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\begin{document}
+
+\title{Membrane-Aware Geometric Modeling of PROTAC Attachment Points and Linker Length for the Lipid-Droplet Enzyme HSD17B13}
+\titlerunning{Membrane-aware PROTAC geometry for HSD17B13}
+
+\author{Emmanuel Brown}
+\authorrunning{E. Brown}
+\institute{School of Science and Technology Champions College Prep High School, Houston, TX, USA\\
+\email{emmanuelbr444@gmail.com}}
+
+\maketitle
+
+\begin{abstract}
+HSD17B13 is a lipid-droplet and endoplasmic-reticulum membrane enzyme whose loss-of-function variants protect against chronic liver disease, which makes targeted degradation attractive. A PROTAC must bring an E3 ligase close to a reachable lysine while the target is anchored in a membrane, a constraint that soluble-protein design rarely faces. We built a membrane-aware geometric model asking whether a CRL4-CRBN assembly tethered at a given ligand atom and linker length can form on the cytosolic side of a membrane plane and bring a lysine within reach of the E2. Our main finding is that the membrane, not steric clash with the E3 assembly, limits where a linker can leave the compound 2 inhibitor series: the original linker exit has no surviving placement in any of six crystallographic copies, although more than 2{,}400 clash-free placements pass the CRL4 test. Across eight copies only 9 of 12{,}734 clash-free placements survive the dimer-based membrane estimate, and a median of 0.5\% survive any of eight directions, against 12 to 22\% for compound 1 in three copies. The exclusion persists for planes shifted by up to 15~\AA\ and normals tilted by up to 40$^\circ$, and compound 2's exit atoms lie nearer the plane (median 4.4~\AA\ below it) than compound 1's (12.4~\AA). For compound 1, feasibility depends on the membrane direction, and PEG designs trade reach against robustness: C5-PEG8 has the highest lysine-reach share (42\%, 15 of 36 placements) but only 1 of 36 also survives the dimer-based estimate, whereas F7-PEG11 (26\%, 12 of 46) has 4 of 46. The model recovers three crystallographic degraders but accepts 23 of 30 random decoys, so it filters geometry and does not rank degraders. Shares are of valid placements, not degradation probabilities; no design is shown to degrade HSD17B13.
+
+\keywords{PROTAC \and HSD17B13 \and membrane protein \and geometric sampling \and linker design \and CRBN}
+\end{abstract}
+
+\section{Introduction}
+
+HSD17B13 is a hepatic lipid-droplet protein. A protein-truncating splice variant (rs72613567:TA) is associated with reduced risk of alcoholic and non-alcoholic liver disease and cirrhosis~\cite{abulhusn2018}, which makes inhibiting or removing the enzyme an attractive therapeutic hypothesis. Crystal structures show that terminal helices anchor it in the lipid-droplet membrane and that inhibitor series point toward the lipid or toward solvent~\cite{liu2023}.
+
+Proteolysis-targeting chimeras (PROTACs) bring an E3 ligase to a target through a bifunctional molecule, and ubiquitination requires a target lysine reachable by the E2$\sim$ubiquitin conjugate~\cite{li2020,schapira2019}. For a membrane-anchored target the E3 assembly also cannot occupy the membrane. Where a linker can attach therefore depends on the geometry of both protein and membrane.
+
+We ask which attachment points on known HSD17B13 inhibitor poses allow a CRL4-CRBN assembly to be tethered without clashing with the protein or crossing an estimated membrane plane, and how much each answer depends on the membrane estimate. We use a rigid-body geometric screen, check survivors with explicit linker conformers, and test the pipeline on crystallographic degraders. The contribution is a reproducible filter for linker-exit decisions, not a prediction of degradation.
+
+\section{Methods}
+
+
+\paragraph{Structures.}
+Human HSD17B13 with a compound 2-series inhibitor (PDB 8G9V; ligand YYC; eight chains, dimer partners found by contacts; NAD bound) and dog HSD17B13 with compound 1 (Fig.~\ref{fig:warheads}; PDB 8G89, 8G93; ligand YXW)~\cite{liu2023}. The E3 side is the CRL4-CRBN assembly with its substrate from PDB 9V0B (E2 UBE2D1 catalytic Cys85 S$\gamma$ as the ubiquitin-transfer reference point), with a CRBN thalidomide-binding-domain and pomalidomide frame from a Boltz model of a pomalidomide-PEG2 ligand . No ternary structure is claimed: Boltz could not model the complex, so rigid-body sampling replaces it.
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=0.7\textwidth]{fig_warheads.pdf}
+\caption{The two inhibitor warheads. (a) Compound 2 series; the tolyl methyl is the original linker exit. (b) Compound 1 with the five attachment atoms tested (F7, C5, C13, C12, C15); the cyclohexane is drawn with its crystal (1$r$,4$r$) configuration.}
+\label{fig:warheads}
+\end{figure}
+
+\paragraph{Rigid-body sampling.}
+The linker is a flexible tether of reach about 1.25~\AA\ per bond between the exit vector $E$ at a ligand atom and the pomalidomide linker nitrogen, tested at 4, 7, 10 and 13 bonds. Random rigid placements of the CRL4-CRBN body (19,459 heavy atoms) are accepted when the tether is satisfiable and no body heavy atom lies within the clash cutoff of a heavy atom of the target dimer or NAD. The cutoff was calibrated on the dBET6 complex (PDB 6BOY), whose closest real BRD4--CRBN heavy-atom contact is 2.74~\AA; a 3.0~\AA\ cutoff rejected the real pose, so 2.6~\AA\ was used.
+
+\paragraph{Membrane model.}
+The membrane is a single plane: the real environment is a lipid-droplet monolayer or ER bilayer with thickness and curvature, and the protein's orientation is estimated. The normal $n$ is the unit vector from the centroid of the catalytic-core C$\alpha$ atoms (residues 45--250) to that of the anchor-segment C$\alpha$ atoms (residues 2--30 and 259--288). The plane lies at the 25th percentile of anchor projections along the direction's own normal, and a placement is rejected if any CRL4 atom lies beyond it. It is an exclusion region, not a lipid model. Every result is repeated under eight directions: the dimer-based $n$, an $n$ from chain A alone (26$^\circ$ from it), and six 20$^\circ$ tilts of the dimer $n$. To measure dependence on this estimate, the exit scan was also run with the plane shifted by $-10$ to $+15$~\AA\ along $n$ (positive: away from the protein, leaving more room), with plane percentiles of 10 to 75, and with $n$ tilted by 10, 30, 40, 60 and 90$^\circ$ at 12 azimuths. An earlier version placed tilted planes at the dimer-normal position (a displacement of up to 25~\AA); all counts here use each direction's own plane (Section~\ref{sec:limits}).
+
+\paragraph{Exit scan.}
+Every terminal or low-degree C, N, O or F atom of each ligand at least 3.0~\AA\ from protein and NAD was a candidate; the 12 least buried per ligand were tested at 10 and 13 bonds with 100,000 trials against the CRL4 body and all eight directions, and survivors pass both clash and membrane tests. Two seeds (2026 and 31) were run; counts shown are for seed 2026. To test reproducibility across crystallographic copies, the scan was repeated with 60{,}000 trials and other seeds on the seven other chains of 8G9V (compound 2) and both chains of 8G93 (compound 1).
+
+\paragraph{Explicit linker test.}
+To check the tether approximation, 30 full PROTAC molecules were built: the compound 1 warhead, an ether oxygen at one of five attachment atoms (F7, C5, C13, C12, C15), a PEG or alkyl linker of 9 to 18 bonds, and 4-amino-pomalidomide. For each, up to 15 rigid placements passing the clash and membrane tests were targets. The molecule was embedded (RDKit ETKDGv3~\cite{riniker2015,wang2020}) 60 times per target with the warhead heavy atoms and 20 pomalidomide atoms fixed. A conformer was kept if no linker atom, apart from those within two bonds of the warhead or pomalidomide, lay within 2.6~\AA\ of the protein or the CRL4-CRBN body. Kept conformers were minimised with MMFF94~\cite{halgren1996}, ends fixed; strain is the vacuum energy above the lowest free conformer. Linkers are named PEG$n$, where $n$ is the number of chain atoms between the ether oxygen and the pomalidomide amine nitrogen ($n=5,8,11,14,17$); the tether is $n+1$ bonds (6 to 18). \emph{Stereochemistry.} Warhead atoms are fixed at crystal coordinates, so the cyclohexane keeps its crystal configuration (1$r$,4$r$). The glutarimide centre is (S) in placed poses, set by the unverified Boltz-derived frame, and the ether at C12, C13 or C15 creates an uncontrolled ring stereocentre; strain was therefore recomputed for four designs against references of matching configuration (80 conformers, three seeds).
+
+\paragraph{Lysine reach.}
+For each design and structure, 40 to 60 rigid placements were sampled. For every placement that kept a clash-free linker conformer and a membrane-compatible direction we measured the distance from the E2 Cys85 S$\gamma$ reference atom to the N$\zeta$ of every lysine in the target dimer. A lysine within 15~\AA\ counts as reachable, a threshold from dBET6 and dBET23, whose nearest lysine (K91 of BRD4) lies 12.8 and 12.6~\AA\ from the same reference atom once CRBN is superposed on the crystal. Exposure (Shrake--Rupley, 1.4~\AA\ probe) and cytosolic side (at least five of eight directions) were checked and changed no count; a placement found in several runs is counted once. The 95\% Wilson ranges treat placements as independent, which they are not (chains F and G are copies of one crystal; clustering by lysine-distance vectors leaves 16 to 30 clusters of the 36 lead placements and 26 to 43 of the 46 fallback placements), so we also report each structure separately. The ranges do not cover uncertainty in the structure, membrane or threshold, and a reach share is not a probability of degradation.
+
+\paragraph{Controls.}
+The explicit-linker procedure was applied to crystallographic degraders with both ends fixed (600 conformers): dBET6 and dBET23 (CRBN, BRD4 BD1; PDB 6BOY, 6BN7~\cite{nowak2018}) and MZ1 (VHL; PDB 5T35, both copies~\cite{gadd2017}), with a three-carbon-linker negative control. For the decoy test, the dBET6 warhead was kept and the pomalidomide body was placed by the design sampler (100{,}000 trials, 14-bond tether); placements passing the rigid filters were decoys, each run through the explicit-linker test (30 conformers).
+
+\section{Results}
+
+\subsection{Controls on crystallographic degraders}
+
+On dBET6 the crystallographic pose passes the geometric and clash filters (closest contact of the full CRL4 assembly 3.44~\AA), and the nearest BRD4 lysine to the E2 reference atom is 12.8~\AA\ away. The explicit-linker controls (600 conformers, ends fixed) gave clash-free fractions of 481 (80\%) for dBET6, 15 (2.5\%) for dBET23 and 33 (5.5\%) and 24 (4.0\%) for the two MZ1 copies, with minimum strains of 35.8, 56.5, 100.2 and 93.8~kcal/mol (vacuum MMFF94 above the lowest free conformer). Strains of 36 to 116 kcal/mol for these degraders, against 19 to 30 for our candidates, show that vacuum strain cannot accept or reject a design. The negative control (dBET6 with a three-carbon linker) produced no conformer (0 of 600: the ends are too far apart), so it does not test the clash filter. The pipeline recovers known geometries.
+
+\emph{Decoy test.} With the dBET6 warhead fixed, 2.1\% of 100{,}000 random placements of the pomalidomide body passed the rigid filters, and 888 also passed the body clash filter. Of 30 random decoys, 23 (77\%) had a clash-free explicit-linker conformer (crystal: 25 of 30 conformers). The decoys' mean clash-free fraction was 37\% (crystal 83\%; 3 decoys higher), and their lowest strains were 37.6 to 48.6 (median 41.5) against 36.3~kcal/mol for the crystal. The filters thus accept most random placements, while strain and clash-free fraction favour the crystal pose; with one degrader there is no threshold, and some decoys may be feasible. No decoy lay within 10~\AA\ pomalidomide RMSD of the crystal pose, so the sampler does not recover the pose either. We claim recovery of known geometries and limited, unquantified discrimination.
+
+\subsection{The original compound 2 exit is excluded across the membrane envelope tested}
+
+For the compound 2-series ligand (YYC), the original tolyl-methyl exit (C7) gave no membrane-compatible placement in any of the eight directions at 10 or 13 bonds. This is not specific to one atom: with each direction's own plane, 23 of 24 atom-and-length tests have no survivor (Fig.~\ref{fig:scan}a). The exception is one placement (C27, 13 bonds, tilt 3); the second seed also gives 23 of 24, with O20 at 13 bonds (one placement each under tilts 3 and 4). For C7 and C1, 102 to 376 placements pass the CRL4 clash test, so the membrane excludes them, not CRL4.
+
+The exclusion holds across the plane positions tested: neither the dimer-based nor the chain-A direction gives a survivor for any shift from $-10$ to $+15$~\AA\ or any percentile from 10 to 75, and at $+15$~\AA\ at most 7 of 1{,}201 clash-free placements (0.6\%) survive under any direction (Fig.~\ref{fig:scan}c). It weakens only when the normal is tilted far from the estimate: the surviving share averages at most 0.1\% up to 20$^\circ$, 0.2\% at 40$^\circ$, 0.7\% at 60$^\circ$ and 5.0\% at 90$^\circ$ (maximum over azimuths 0.7, 3.8 and 26.7\% at 40, 60 and 90$^\circ$; Fig.~\ref{fig:scan}d). The exclusion is therefore robust within about 40$^\circ$ of the estimated normal and for planes from 10~\AA\ closer to the protein to 15~\AA\ farther from it, and conditional beyond.
+
+\emph{Replication across crystallographic copies.} The original exit C7 has no survivor in the primary copy or in five further copies (2{,}479 clash-free placements). Over all eight compound 2 copies, 165 of 188 tests have no survivor, 9 of 12{,}734 clash-free placements (0.07\%) survive the dimer-based direction, and 0 to 3.7\% (median 0.5\%) survive any direction. Other exit atoms (C17, C27, O20 and a few more) gave occasional survivors, mostly under tilts, so the result is firmer for the original exit than for the whole ligand. For compound 1, 12.3 to 21.7\% of clash-free placements survive any direction in each of three copies (1.1 to 2.9\% the dimer-based one); every compound 2 copy lies below every compound 1 copy (exact $p=0.006$, 8 against 3 copies; descriptive, as the 8G9V chains share one crystal).
+
+\emph{Geometric explanation.} In the primary copy compound 2's exit atoms lie 0.6~\AA\ above to 12.0~\AA\ below the plane (median 4.4~\AA\ below), against 9.2 to 17.6~\AA\ (12.4~\AA) for compound 1 (Mann--Whitney $p=0.0002$; descriptive, as atoms of one ligand are not independent). Over all 22 atoms, depth tracks dimer-direction survivors ($\rho=-0.59$, $p=0.004$), and the three atoms at least 13~\AA\ deep all have them; depth is not sufficient, since within compound 1 survivors also need an exit vector turned away from the normal ($\rho=0.87$). The loss of the compound 2 exit thus follows how close its exit points lie to the membrane.
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=\textwidth]{fig_exit_scan.pdf}
+\caption{Exit scan and membrane sensitivity. Surviving placements under eight direction estimates (dimer normal, chain-A normal, six 20$^\circ$ tilts t0--t5) for (a) compound 2 (human 8G9V) and (b) compound 1 (dog 8G89); cells give survivors at 10/13 bonds. (c) Surviving share of clash-free placements against plane shift (positive: away from the protein; two seeds; compound 1: F7, C5, C13). (d) The same against tilt of the normal (line, mean over 12 azimuths; band, range).}
+\label{fig:scan}
+\end{figure}
+
+\subsection{Compound 1 is usable at selected atoms, conditional on membrane direction}
+
+For compound 1 (dog 8G89), 11 of 20 tests have survivors (Fig.~\ref{fig:scan}b); under the dimer-based direction the original exit F7 gives 4 and 18 at 10 and 13 bonds. Six atoms have survivors (F7, C5, C13, C12, C15, and O21 at 13 bonds only); C2, C1, C23 and F29 are blocked. Pooled over F7, C5 and C13 (2{,}283 clash-free placements), 2.3\% survive under the dimer-based direction, none under the chain-A-only direction or tilts 0 and 1, and 19\% and 17\% under tilts 3 and 4 (C15 alone has 2 chain-A survivors). The dimer-direction count is 6 at a shift of $-10$~\AA, 53 at 0 and 249 at $+15$~\AA\. Dimer-direction survivors rise with the angle between the exit vector and the normal (Spearman $\rho=0.87$, $p=0.0009$); none appear within 45$^\circ$. Most compound 1 placements thus depend on a tilted normal (tilts 2 to 4) or a plane farther from the protein than estimated, and the model cannot tell which.
+
+\subsection{Explicit linkers change the ranking}
+
+Of 30 candidate molecules, 24 have a rigid placement with a clash-free linker conformer. \textbf{C15 has none} in the dog structure, though it looked most permissive in the reach-only screen. F7 and C5 are most workable: 7 to 12 of 15 tested placements have a clash-free linker conformer for F7 and 7 to 11 for C5. C12 has high clash-free fractions (53--93\%) but few membrane-compatible directions, and C13 is poor (2 to 5 of 15). PEG linkers (cLogP 2.9 to 3.4) are favoured over alkyl (6.0 to 7.2). These counts are one realisation of the screen (Section~\ref{sec:limits}).
+
+\emph{Transfer from dog to human.} Compound 1 is crystallised only with dog HSD17B13 (86\% identical to human; 19 of 20 residues within 5~\AA\ of compound 1 identical). Moved rigidly into human 8G9V it clashes with anchor residues 285 to 288 in six of eight chains; in the nearly clash-free chains F and G, F7, C5 and C13 again have survivors and the explicit-linker test gave a clash-free linker for 5 to 12 of 15 placements in all eight runs.
+
+\subsection{Ubiquitination reach and the working lead}
+
+Reach depends strongly on linker length (Table~\ref{tab:het}). With the 15- and 18-bond linkers that the earlier screen ranked first, only 8 to 14\% of valid placements put a lysine within 15~\AA\ of the E2 reference atom, and the median nearest distance in the human chains is 20 to 23~\AA, against 12.6 and 12.8~\AA\ in the dBET23 and dBET6 crystal structures. The 6-bond linkers (PEG5) reach best in the human chains (17 of 27 placements for C5, 6 of 12 for F7) but have no valid placement in the dog structure (none of 1{,}302 and 757 rigid placements passes the membrane test). Every counted lysine (K133, K161, K227) was exposed and cytosolic; K153 is covered by the dimer interface.
+
+
+\begin{table}[!tb]
+\caption{Lysine reach by structure: placements with a lysine within 15~\AA\ of the E2 Cys85 S$\gamma$, of valid placements (clash-free linker, membrane-compatible direction; duplicates removed). Bonds: tether length ($n+1$ for PEG$n$). Range: 95\% Wilson interval of the pooled share. Joint: placements that reach a lysine \emph{and} survive the dimer-based direction, of all valid placements. Dashes: no valid placement. Chain F and G differed ($p<0.05$, Fisher) only for C5-PEG5, about what chance gives across 21 designs.}
+\label{tab:het}
+\centering
+\setlength{\tabcolsep}{3.5pt}
+\small\begin{tabular}{llccccc}
+\toprule
+Design & Bonds & Chain F & Chain G & Dog & All (95\% range) & Joint\\
+\midrule
+C5, PEG5 & 6 & 11/13 & 6/14 & -- & 17/27 (44--78\%) & 0/27\\
+C5, PEG8 (lead) & 9 & 3/10 & 5/15 & 7/11 & 15/36 (27--58\%) & 1/36\\
+C5, PEG14 & 15 & 6/28 & 3/22 & 1/22 & 10/72 (8--24\%) & 0/72\\
+F7, PEG5 & 6 & 4/6 & 2/6 & -- & 6/12 (25--75\%) & 2/12\\
+F7, PEG8 & 9 & 3/14 & 2/15 & 5/15 & 10/44 (13--37\%) & 1/44\\
+F7, PEG11 (fallback) & 12 & 4/18 & 5/14 & 3/14 & 12/46 (16--40\%) & 4/46\\
+F7, PEG14 & 15 & 3/25 & 2/21 & 1/24 & 6/70 (4--17\%) & 2/70\\
+F7, PEG17 & 18 & 2/20 & 1/22 & 2/23 & 5/65 (3--17\%) & 3/65\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:het} shows that reach alone does not separate the lead from the fallback. The lead's pooled 42\% rests on a dog share of 64\% and human shares of 30 and 33\%; the dog--human difference is not significant (Fisher $p=0.14$), but the human chains alone give 8 of 25 (32\%, 17--52\%). The fallback is consistent across structures (22, 36 and 21\%), and the 15- and 18-bond linkers stay at 4 to 21\% everywhere. Reach also depends on the membrane estimate: of the 15 reaching lead placements, 1 survives the dimer-based direction, 2 tilt 2, 8 tilt 3, 12 tilt 4 and 4 tilt 5 (placements can survive several directions), and none the chain-A-only direction or tilts 0 and 1; for the fallback the counts are 4, 4, 5, 10 and 5 of 12.
+
+We name C5-PEG8 the working lead on reach (Fig.~\ref{fig:lead}): the compound 1 warhead, an ether on aromatic carbon C5, a 9-bond PEG linker and 4-amino-pomalidomide (MW 795, cLogP 3.33; SMILES in the repository). It is the shortest design that assembles in both species and has the best reach among them (15 of 36, 42\%, range 27--58\%; best distance 6.0~\AA\ in the dog structure). Its weaknesses are a small sample, dependence on a tilted membrane direction (1 of 36 placements both reaches a lysine and survives the dimer-based estimate), and untested affinity with an ether at C5. F7-PEG11 (MW 821, cLogP 3.20) reaches a lysine in 12 of 46 placements (26\%, 16--40\%), 4 of 46 dimer-compatible, consistently across structures. C5-PEG8 is the highest-reach design and F7-PEG11 the more membrane-robust; the choice depends on which membrane direction is closer to the real one. Strain does not separate them: with a reference of matching configuration the reference energy varied across three seeds by 14.1 (C5-PEG8) and 5.7~kcal/mol (F7-PEG11), so differences below about 6~kcal/mol are unresolved.
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=\textwidth]{fig_gallery2.pdf}
+\caption{The two designs carried forward: compound 1 warhead (crystal cyclohexane configuration), ether at the labelled atom, PEG linker, pomalidomide. (a) Highest reach, C5-PEG8 (9 bonds). (b) More membrane-robust, F7-PEG11 (12 bonds). The glutarimide centre is not drawn; MW and cLogP are recomputed from the drawn structures.}
+\label{fig:lead}
+\end{figure}
+
+\section{Discussion and Limitations}\label{sec:limits}
+
+\emph{What the evidence supports.} The best-supported finding is that, in this planar-membrane model, the membrane and not CRL4 sterics excludes the original compound 2 exit. It has no survivor in six crystallographic copies, while more than 2{,}400 clash-free placements pass, and under 1\% of clash-free placements survive at planes up to 15~\AA\ away or normals tilted by up to 40$^\circ$; compound 2 is excluded more strongly than compound 1 in every copy, consistent with its exit atoms lying nearer the plane. This concerns the model, which has no lipid thickness or curvature, and is not proof that attachment is impossible; other compound 2 atoms show occasional tilt-only survivors. Second, compound 1 has feasible exits (F7, C5, C13, C12, C15), but whether they survive depends on the membrane direction. Third, the designs are hypotheses: C5-PEG8 has the highest lysine reach but depends on a tilted direction, F7-PEG11 is more membrane-robust, and C15, best under the tether-only screen, has no valid linker conformer in the dog structure. Fourth, the pipeline is a geometric filter: it recovers crystal geometries but accepts most decoys.
+
+The main limits are the following. (i)~The membrane direction is estimated; it is the largest uncertainty for compound 1, whose survivors almost vanish under the chain-A-only direction and fall about ninefold (53 to 6) for a plane 10~\AA\ closer to the protein. (ii)~Compound 1 rests on the dog structure and a rigid transfer into two human chains; the sampler is rigid and uses only CRBN. (iii)~Validation is limited: three degraders, real clash-free fractions of 2.5--80\%, no known non-working degrader, and a decoy test with one degrader and 30 decoys. (iv)~Lysine reach rests on 10 to 28 placements per structure and a 15~\AA\ threshold calibrated on two crystal structures of one target; placements are correlated, so the Wilson ranges are optimistic. (v)~Stereochemistry is partly controlled (unverified glutarimide configuration; uncontrolled ring stereocentres at C12, C13, C15) and the strain reference is not converged (6 to 14~kcal/mol across seeds), so strain differences are not interpretable. (vi)~Tilted planes in the first exit scan, pose lists and dog screen sat at the dimer-plane position; correcting this changed tilted-direction counts (compound 2: 22 to 23 of 24 excluded) but not clash-free, dimer-direction or reach counts. Copy replicates used 60{,}000 trials and share one crystal (8G9V chains).
+
+
+
+\section{Conclusion}
+The membrane plane, rather than the E3 assembly, is what rules out the original linker exit of the compound 2 series in our model, and the result reproduces across crystal copies, seeds, plane positions and moderate tilts. This gives a falsifiable prediction: a CRBN PROTAC linked at that tolyl-methyl exit should degrade HSD17B13 less well than one linked at a compound 1 position such as F7 or C5. Testing C5-PEG8 and F7-PEG11 would show whether the membrane-direction dependence matters in cells.
+
+\section*{Data and Code Availability}
+Structures: PDB 8G9V, 8G89, 8G93, 8G84, 9V0B, 6BOY, 6BN7, 5T35. Scripts, results, the Boltz frame and figures are at \url{https://github.com/potenty/hsd17b13-protac-screen}; \texttt{audit/} and \texttt{validation/} hold the sensitivity, per-structure, copy-replication (\texttt{copy\_replicates.py}), strain, decoy and rerun scripts and outputs. Software: Python 3.13, RDKit 2026.09.3, NumPy, SciPy, Biopython. Exit scans use seeds 2026 and 31 (copy replicates: other seeds, 60{,}000 trials), embedding seeds 5, 7, 11; the 30-design dog screen is one realisation. The exit scan and the lead and fallback runs reproduced exactly; the pipeline was not re-run end to end, so saved result files are the record.
+
+\begin{thebibliography}{8}
+\bibitem{abulhusn2018} Abul-Husn, N.S., Cheng, X., Li, A.H., et al.: A protein-truncating HSD17B13 variant and protection from chronic liver disease. N. Engl. J. Med. 378(12), 1096--1106 (2018). \doi{10.1056/NEJMoa1712191}
+\bibitem{liu2023} Liu, S., Sommese, R.F., Nedoma, N.L., Stevens, L.M., Dutra, J.K., Zhang, L., Edmonds, D.J., Wang, Y., Garnsey, M., Clasquin, M.F.: Structural basis of lipid-droplet localization of 17-beta-hydroxysteroid dehydrogenase 13. Nat. Commun. 14, 5158 (2023). \doi{10.1038/s41467-023-40766-0}
+\bibitem{li2020} Li, X., Song, Y.: Proteolysis-targeting chimera (PROTAC) for targeted protein degradation and cancer therapy. J. Hematol. Oncol. 13, 50 (2020). \doi{10.1186/s13045-020-00885-3}
+\bibitem{schapira2019} Schapira, M., Calabrese, M.F., Bullock, A.N., Crews, C.M.: Targeted protein degradation: expanding the toolbox. Nat. Rev. Drug Discov. 18(12), 949--963 (2019). \doi{10.1038/s41573-019-0047-y}
+\bibitem{nowak2018} Nowak, R.P., DeAngelo, S.L., Buckley, D., et al.: Plasticity in binding confers selectivity in ligand-induced protein degradation. Nat. Chem. Biol. 14(7), 706--714 (2018). \doi{10.1038/s41589-018-0055-y}
+\bibitem{gadd2017} Gadd, M.S., Testa, A., Lucas, X., et al.: Structural basis of PROTAC cooperative recognition for selective protein degradation. Nat. Chem. Biol. 13(5), 514--521 (2017). \doi{10.1038/nchembio.2329}
+\bibitem{riniker2015} Riniker, S., Landrum, G.A.: Better informed distance geometry: using what we know to improve conformation generation. J. Chem. Inf. Model. 55(12), 2562--2574 (2015). \doi{10.1021/acs.jcim.5b00654}
+\bibitem{wang2020} Wang, S., Witek, J., Landrum, G.A., Riniker, S.: Improving conformer generation for small rings and macrocycles based on distance geometry and experimental torsional-angle preferences. J. Chem. Inf. Model. 60(4), 2044--2058 (2020). \doi{10.1021/acs.jcim.0c00025}
+\bibitem{halgren1996} Halgren, T.A.: Merck molecular force field. I. Basis, form, scope, parametrization, and performance of MMFF94. J. Comput. Chem. 17(5--6), 490--519 (1996). \url{https://doi.org/10.1002/(SICI)1096-987X(199604)17:5/6%3C490::AID-JCC1%3E3.0.CO;2-P}
+\end{thebibliography}
+
+\end{document}

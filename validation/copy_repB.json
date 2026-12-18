@@ -1,0 +1,1950 @@
+{
+ "8G93:A:YXW": [
+  {
+   "atom": "F7",
+   "nb": 10,
+   "burial": 26.0,
+   "clash_free": 410,
+   "per_dir": [
+    4,
+    0,
+    0,
+    0,
+    2,
+    47,
+    47,
+    2
+   ],
+   "any_dir": 64
+  },
+  {
+   "atom": "F7",
+   "nb": 13,
+   "burial": 26.0,
+   "clash_free": 614,
+   "per_dir": [
+    12,
+    0,
+    0,
+    0,
+    12,
+    73,
+    68,
+    5
+   ],
+   "any_dir": 91
+  },
+  {
+   "atom": "C5",
+   "nb": 10,
+   "burial": 28.0,
+   "clash_free": 399,
+   "per_dir": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    14,
+    19,
+    1
+   ],
+   "any_dir": 22
+  },
+  {
+   "atom": "C5",
+   "nb": 13,
+   "burial": 28.0,
+   "clash_free": 592,
+   "per_dir": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    38,
+    38,
+    5
+   ],
+   "any_dir": 51
+  },
+  {
+   "atom": "C12",
+   "nb": 10,
+   "burial": 32.0,
+   "clash_free": 260,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    15,
+    10,
+    0
+   ],
+   "any_dir": 17
+  },
+  {
+   "atom": "C12",
+   "nb": 13,
+   "burial": 32.0,
+   "clash_free": 503,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    34,
+    28,
+    0
+   ],
+   "any_dir": 44
+  },
+  {
+   "atom": "C6",
+   "nb": 10,
+   "burial": 37.0,
+   "clash_free": 278,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "any_dir": 1
+  },
+  {
+   "atom": "C6",
+   "nb": 13,
+   "burial": 37.0,
+   "clash_free": 453,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    8,
+    0
+   ],
+   "any_dir": 8
+  },
+  {
+   "atom": "C1",
+   "nb": 10,
+   "burial": 39.0,
+   "clash_free": 2,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C1",
+   "nb": 13,
+   "burial": 39.0,
+   "clash_free": 6,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C2",
+   "nb": 10,
+   "burial": 42.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C2",
+   "nb": 13,
+   "burial": 42.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C13",
+   "nb": 10,
+   "burial": 44.0,
+   "clash_free": 455,
+   "per_dir": [
+    11,
+    0,
+    0,
+    0,
+    9,
+    87,
+    80,
+    3
+   ],
+   "any_dir": 104
+  },
+  {
+   "atom": "C13",
+   "nb": 13,
+   "burial": 44.0,
+   "clash_free": 598,
+   "per_dir": [
+    46,
+    13,
+    4,
+    3,
+    50,
+    153,
+    119,
+    23
+   ],
+   "any_dir": 167
+  },
+  {
+   "atom": "O21",
+   "nb": 10,
+   "burial": 53.0,
+   "clash_free": 3,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O21",
+   "nb": 13,
+   "burial": 53.0,
+   "clash_free": 91,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C23",
+   "nb": 10,
+   "burial": 72.0,
+   "clash_free": 1,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C23",
+   "nb": 13,
+   "burial": 72.0,
+   "clash_free": 44,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C15",
+   "nb": 10,
+   "burial": 79.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C15",
+   "nb": 13,
+   "burial": 79.0,
+   "clash_free": 22,
+   "per_dir": [
+    4,
+    1,
+    1,
+    2,
+    9,
+    14,
+    10,
+    2
+   ],
+   "any_dir": 14
+  },
+  {
+   "atom": "C26",
+   "nb": 10,
+   "burial": 99.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C26",
+   "nb": 13,
+   "burial": 99.0,
+   "clash_free": 1,
+   "per_dir": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "any_dir": 1
+  }
+ ],
+ "8G93:B:YXW": [
+  {
+   "atom": "F7",
+   "nb": 10,
+   "burial": 32.0,
+   "clash_free": 238,
+   "per_dir": [
+    1,
+    0,
+    21,
+    19,
+    0,
+    0,
+    0,
+    1
+   ],
+   "any_dir": 25
+  },
+  {
+   "atom": "F7",
+   "nb": 13,
+   "burial": 32.0,
+   "clash_free": 516,
+   "per_dir": [
+    11,
+    0,
+    87,
+    74,
+    5,
+    0,
+    0,
+    8
+   ],
+   "any_dir": 102
+  },
+  {
+   "atom": "C5",
+   "nb": 10,
+   "burial": 33.0,
+   "clash_free": 280,
+   "per_dir": [
+    0,
+    0,
+    9,
+    10,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 12
+  },
+  {
+   "atom": "C5",
+   "nb": 13,
+   "burial": 33.0,
+   "clash_free": 445,
+   "per_dir": [
+    2,
+    0,
+    25,
+    33,
+    1,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 39
+  },
+  {
+   "atom": "C6",
+   "nb": 10,
+   "burial": 37.0,
+   "clash_free": 50,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C6",
+   "nb": 13,
+   "burial": 37.0,
+   "clash_free": 250,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C1",
+   "nb": 10,
+   "burial": 38.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C1",
+   "nb": 13,
+   "burial": 38.0,
+   "clash_free": 1,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C2",
+   "nb": 10,
+   "burial": 40.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C2",
+   "nb": 13,
+   "burial": 40.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C12",
+   "nb": 10,
+   "burial": 47.0,
+   "clash_free": 68,
+   "per_dir": [
+    0,
+    0,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 3
+  },
+  {
+   "atom": "C12",
+   "nb": 13,
+   "burial": 47.0,
+   "clash_free": 448,
+   "per_dir": [
+    0,
+    0,
+    24,
+    17,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 28
+  },
+  {
+   "atom": "C13",
+   "nb": 10,
+   "burial": 50.0,
+   "clash_free": 287,
+   "per_dir": [
+    5,
+    0,
+    70,
+    49,
+    1,
+    0,
+    0,
+    3
+   ],
+   "any_dir": 77
+  },
+  {
+   "atom": "C13",
+   "nb": 13,
+   "burial": 50.0,
+   "clash_free": 465,
+   "per_dir": [
+    14,
+    2,
+    105,
+    76,
+    7,
+    0,
+    0,
+    23
+   ],
+   "any_dir": 115
+  },
+  {
+   "atom": "O21",
+   "nb": 10,
+   "burial": 57.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O21",
+   "nb": 13,
+   "burial": 57.0,
+   "clash_free": 4,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C23",
+   "nb": 10,
+   "burial": 72.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C23",
+   "nb": 13,
+   "burial": 72.0,
+   "clash_free": 3,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "F29",
+   "nb": 10,
+   "burial": 94.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "F29",
+   "nb": 13,
+   "burial": 94.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C26",
+   "nb": 10,
+   "burial": 101.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C26",
+   "nb": 13,
+   "burial": 101.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  }
+ ],
+ "8G9V:D:YYC": [
+  {
+   "atom": "C1",
+   "nb": 10,
+   "burial": 27.0,
+   "clash_free": 118,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C1",
+   "nb": 13,
+   "burial": 27.0,
+   "clash_free": 404,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O19",
+   "nb": 10,
+   "burial": 33.0,
+   "clash_free": 2,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O19",
+   "nb": 13,
+   "burial": 33.0,
+   "clash_free": 110,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C17",
+   "nb": 10,
+   "burial": 38.0,
+   "clash_free": 6,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C17",
+   "nb": 13,
+   "burial": 38.0,
+   "clash_free": 119,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C4",
+   "nb": 10,
+   "burial": 48.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C4",
+   "nb": 13,
+   "burial": 48.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C6",
+   "nb": 10,
+   "burial": 48.0,
+   "clash_free": 5,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C6",
+   "nb": 13,
+   "burial": 48.0,
+   "clash_free": 78,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C27",
+   "nb": 10,
+   "burial": 53.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C27",
+   "nb": 13,
+   "burial": 53.0,
+   "clash_free": 50,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 1
+  },
+  {
+   "atom": "O10",
+   "nb": 10,
+   "burial": 61.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O10",
+   "nb": 13,
+   "burial": 61.0,
+   "clash_free": 34,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C31",
+   "nb": 10,
+   "burial": 65.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C31",
+   "nb": 13,
+   "burial": 65.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O9",
+   "nb": 10,
+   "burial": 68.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O9",
+   "nb": 13,
+   "burial": 68.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C12",
+   "nb": 10,
+   "burial": 70.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C12",
+   "nb": 13,
+   "burial": 70.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O29",
+   "nb": 10,
+   "burial": 99.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O29",
+   "nb": 13,
+   "burial": 99.0,
+   "clash_free": 3,
+   "per_dir": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 1
+  }
+ ],
+ "8G9V:F:YYC": [
+  {
+   "atom": "C3",
+   "nb": 10,
+   "burial": 11.0,
+   "clash_free": 109,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C3",
+   "nb": 13,
+   "burial": 11.0,
+   "clash_free": 319,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    4,
+    0,
+    0
+   ],
+   "any_dir": 4
+  },
+  {
+   "atom": "C1",
+   "nb": 10,
+   "burial": 13.0,
+   "clash_free": 282,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C1",
+   "nb": 13,
+   "burial": 13.0,
+   "clash_free": 442,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 1
+  },
+  {
+   "atom": "C7",
+   "nb": 10,
+   "burial": 24.0,
+   "clash_free": 271,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C7",
+   "nb": 13,
+   "burial": 24.0,
+   "clash_free": 470,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O20",
+   "nb": 10,
+   "burial": 35.0,
+   "clash_free": 114,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0
+   ],
+   "any_dir": 2
+  },
+  {
+   "atom": "O20",
+   "nb": 13,
+   "burial": 35.0,
+   "clash_free": 377,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    13,
+    5,
+    0,
+    0
+   ],
+   "any_dir": 14
+  },
+  {
+   "atom": "C4",
+   "nb": 10,
+   "burial": 36.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C4",
+   "nb": 13,
+   "burial": 36.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C17",
+   "nb": 10,
+   "burial": 48.0,
+   "clash_free": 48,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C17",
+   "nb": 13,
+   "burial": 48.0,
+   "clash_free": 307,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "any_dir": 1
+  },
+  {
+   "atom": "C6",
+   "nb": 10,
+   "burial": 51.0,
+   "clash_free": 11,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C6",
+   "nb": 13,
+   "burial": 51.0,
+   "clash_free": 83,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C27",
+   "nb": 10,
+   "burial": 54.0,
+   "clash_free": 31,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0
+   ],
+   "any_dir": 2
+  },
+  {
+   "atom": "C27",
+   "nb": 13,
+   "burial": 54.0,
+   "clash_free": 326,
+   "per_dir": [
+    5,
+    1,
+    0,
+    3,
+    40,
+    29,
+    1,
+    0
+   ],
+   "any_dir": 43
+  },
+  {
+   "atom": "C31",
+   "nb": 10,
+   "burial": 66.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C31",
+   "nb": 13,
+   "burial": 66.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O9",
+   "nb": 10,
+   "burial": 67.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O9",
+   "nb": 13,
+   "burial": 67.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C12",
+   "nb": 10,
+   "burial": 67.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C12",
+   "nb": 13,
+   "burial": 67.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O10",
+   "nb": 10,
+   "burial": 68.0,
+   "clash_free": 4,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O10",
+   "nb": 13,
+   "burial": 68.0,
+   "clash_free": 58,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  }
+ ],
+ "8G9V:H:YYC": [
+  {
+   "atom": "C7",
+   "nb": 10,
+   "burial": 39.0,
+   "clash_free": 31,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C7",
+   "nb": 13,
+   "burial": 39.0,
+   "clash_free": 154,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C1",
+   "nb": 10,
+   "burial": 41.0,
+   "clash_free": 15,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C1",
+   "nb": 13,
+   "burial": 41.0,
+   "clash_free": 204,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C17",
+   "nb": 10,
+   "burial": 63.0,
+   "clash_free": 2,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C17",
+   "nb": 13,
+   "burial": 63.0,
+   "clash_free": 36,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O19",
+   "nb": 10,
+   "burial": 65.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O19",
+   "nb": 13,
+   "burial": 65.0,
+   "clash_free": 35,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C4",
+   "nb": 10,
+   "burial": 66.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C4",
+   "nb": 13,
+   "burial": 66.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O9",
+   "nb": 10,
+   "burial": 72.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O9",
+   "nb": 13,
+   "burial": 72.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O10",
+   "nb": 10,
+   "burial": 73.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O10",
+   "nb": 13,
+   "burial": 73.0,
+   "clash_free": 15,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O20",
+   "nb": 10,
+   "burial": 74.0,
+   "clash_free": 1,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "O20",
+   "nb": 13,
+   "burial": 74.0,
+   "clash_free": 12,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "N21",
+   "nb": 10,
+   "burial": 74.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "N21",
+   "nb": 13,
+   "burial": 74.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C31",
+   "nb": 10,
+   "burial": 74.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C31",
+   "nb": 13,
+   "burial": 74.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C14",
+   "nb": 10,
+   "burial": 84.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C14",
+   "nb": 13,
+   "burial": 84.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C24",
+   "nb": 10,
+   "burial": 86.0,
+   "clash_free": 0,
+   "per_dir": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 0
+  },
+  {
+   "atom": "C24",
+   "nb": 13,
+   "burial": 86.0,
+   "clash_free": 4,
+   "per_dir": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "any_dir": 1
+  }
+ ]
+}

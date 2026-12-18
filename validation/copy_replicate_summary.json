@@ -1,0 +1,123 @@
+{
+ "8G9V:A": {
+  "kind": "YYC",
+  "tests": 24,
+  "nosurv": 23,
+  "clash": 1201,
+  "any": 1,
+  "dimer": 0,
+  "chainA": 0,
+  "share_any": 0.08,
+  "share_dimer": 0.0
+ },
+ "8G89:A": {
+  "kind": "YXW",
+  "tests": 20,
+  "nosurv": 9,
+  "clash": 2908,
+  "any": 632,
+  "dimer": 83,
+  "chainA": 2,
+  "share_any": 21.73,
+  "share_dimer": 2.85
+ },
+ "8G9V:C:YYC": {
+  "kind": "YYC",
+  "tests": 24,
+  "nosurv": 21,
+  "clash": 1918,
+  "any": 16,
+  "dimer": 0,
+  "chainA": 0,
+  "share_any": 0.83,
+  "share_dimer": 0.0
+ },
+ "8G9V:E:YYC": {
+  "kind": "YYC",
+  "tests": 24,
+  "nosurv": 24,
+  "clash": 609,
+  "any": 0,
+  "dimer": 0,
+  "chainA": 0,
+  "share_any": 0.0,
+  "share_dimer": 0.0
+ },
+ "8G9V:G:YYC": {
+  "kind": "YYC",
+  "tests": 24,
+  "nosurv": 18,
+  "clash": 3695,
+  "any": 77,
+  "dimer": 3,
+  "chainA": 0,
+  "share_any": 2.08,
+  "share_dimer": 0.08
+ },
+ "8G9V:B:YYC": {
+  "kind": "YYC",
+  "tests": 22,
+  "nosurv": 19,
+  "clash": 621,
+  "any": 23,
+  "dimer": 0,
+  "chainA": 2,
+  "share_any": 3.7,
+  "share_dimer": 0.0
+ },
+ "8G93:A:YXW": {
+  "kind": "YXW",
+  "tests": 22,
+  "nosurv": 10,
+  "clash": 4732,
+  "any": 584,
+  "dimer": 81,
+  "chainA": 14,
+  "share_any": 12.34,
+  "share_dimer": 1.71
+ },
+ "8G93:B:YXW": {
+  "kind": "YXW",
+  "tests": 22,
+  "nosurv": 14,
+  "clash": 3055,
+  "any": 401,
+  "dimer": 33,
+  "chainA": 2,
+  "share_any": 13.13,
+  "share_dimer": 1.08
+ },
+ "8G9V:D:YYC": {
+  "kind": "YYC",
+  "tests": 22,
+  "nosurv": 20,
+  "clash": 929,
+  "any": 2,
+  "dimer": 0,
+  "chainA": 1,
+  "share_any": 0.22,
+  "share_dimer": 0.0
+ },
+ "8G9V:F:YYC": {
+  "kind": "YYC",
+  "tests": 24,
+  "nosurv": 17,
+  "clash": 3252,
+  "any": 67,
+  "dimer": 5,
+  "chainA": 1,
+  "share_any": 2.06,
+  "share_dimer": 0.15
+ },
+ "8G9V:H:YYC": {
+  "kind": "YYC",
+  "tests": 24,
+  "nosurv": 23,
+  "clash": 509,
+  "any": 1,
+  "dimer": 1,
+  "chainA": 1,
+  "share_any": 0.2,
+  "share_dimer": 0.2
+ }
+}
